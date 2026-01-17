@@ -1,0 +1,5 @@
+clorama 
+request 
+os
+discord.py-self
+discord.py
